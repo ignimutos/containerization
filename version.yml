@@ -27,7 +27,7 @@ naive-server:
       klzgrad/forwardproxy: e747854e78743dba85c039b38ed185fb11d93667
 nezha-agent:
   default:
-    version: 2.4.0
+    version: 2.5.0
     components: {}
 tg-signer:
   default:
