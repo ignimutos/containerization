@@ -5,7 +5,7 @@ caddy:
       caddy-dns/cloudflare: a8737d095ad5a48ca031cea6ab704057dbc2d250
       caddyserver/transform-encoder: ba4124974830222da7f12a091cf11ddf4d49363f
       greenpau/caddy-trace: b849748ae8ff2e3a1c2c92b382cdc73f3d94dca0
-      mholt/caddy-l4: 1353123db5e20715b645f93874218821b42630a9
+      mholt/caddy-l4: 43be9fd9ad2d5f617b88b37cd2d3c0b58f9e7900
       caddyserver/replace-response: 80962887e4c680abfd1b11ce1403fa8cc0fdd3d6
   naive:
     version: 2.11.9
@@ -13,7 +13,7 @@ caddy:
       caddy-dns/cloudflare: a8737d095ad5a48ca031cea6ab704057dbc2d250
       caddyserver/transform-encoder: ba4124974830222da7f12a091cf11ddf4d49363f
       greenpau/caddy-trace: b849748ae8ff2e3a1c2c92b382cdc73f3d94dca0
-      mholt/caddy-l4: 1353123db5e20715b645f93874218821b42630a9
+      mholt/caddy-l4: 43be9fd9ad2d5f617b88b37cd2d3c0b58f9e7900
       caddyserver/replace-response: 80962887e4c680abfd1b11ce1403fa8cc0fdd3d6
       klzgrad/naiveproxy: 6acbded5dc48d0c5abcb08364c6bcdbf451329b1
 naive-client:
@@ -27,11 +27,11 @@ naive-server:
       klzgrad/forwardproxy: e747854e78743dba85c039b38ed185fb11d93667
 nezha-agent:
   default:
-    version: 2.5.0
+    version: 2.5.1
     components: {}
 tg-signer:
   default:
-    version: 0.9.2
+    version: 0.9.3
     components: {}
 tor2socks:
   default:
