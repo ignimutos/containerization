@@ -5,7 +5,7 @@ caddy:
       caddy-dns/cloudflare: a8737d095ad5a48ca031cea6ab704057dbc2d250
       caddyserver/transform-encoder: aa38ba9fac31e96fb304fb2736b560c2c98eacc1
       greenpau/caddy-trace: b849748ae8ff2e3a1c2c92b382cdc73f3d94dca0
-      mholt/caddy-l4: 83261eddca6a4a20bcdb8790f6393d9e6f140abf
+      mholt/caddy-l4: dfd9bd8cac9f46f512d5383851a2a447629ea78b
       caddyserver/replace-response: 80962887e4c680abfd1b11ce1403fa8cc0fdd3d6
   naive:
     version: 2.11.9
@@ -13,7 +13,7 @@ caddy:
       caddy-dns/cloudflare: a8737d095ad5a48ca031cea6ab704057dbc2d250
       caddyserver/transform-encoder: aa38ba9fac31e96fb304fb2736b560c2c98eacc1
       greenpau/caddy-trace: b849748ae8ff2e3a1c2c92b382cdc73f3d94dca0
-      mholt/caddy-l4: 83261eddca6a4a20bcdb8790f6393d9e6f140abf
+      mholt/caddy-l4: dfd9bd8cac9f46f512d5383851a2a447629ea78b
       caddyserver/replace-response: 80962887e4c680abfd1b11ce1403fa8cc0fdd3d6
       klzgrad/naiveproxy: 6acbded5dc48d0c5abcb08364c6bcdbf451329b1
 naive-client:
